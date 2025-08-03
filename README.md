@@ -1,4 +1,10 @@
+---
+marp: false
+---
+
 # k8s-rancher-cert-manager-sslip
+
+---
 
 ## cert-manager 
 
@@ -14,19 +20,24 @@ helm install \
   --version v1.18.2 \
   --set crds.enabled=true
 ```
+---
+
 ## k apply -f
 * deploy
 * svc
 * issuer
 * ing
 
+---
+
 ## validatingwebhook
 
 ```sh
 kubectl delete -A ValidatingWebhookConfiguration rke2-ingress-nginx-admission
 ```
+---
 
-## ingress uncomment
+## ingress (uncomment)
 
 ```yaml
 # cert-manager.io/issuer: "letsencrypt-prod"
